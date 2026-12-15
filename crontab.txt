@@ -1,0 +1,2 @@
+# Sortie de : crontab -l
+0 2 * * * /home/claude/tp-bash/backup.sh /home/claude/tp-bash/data >> /home/claude/tp-bash/backup.log 2>&1

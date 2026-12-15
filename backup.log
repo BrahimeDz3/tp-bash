@@ -10,3 +10,7 @@
 [2026-12-15 14:20:40] === Sauvegarde terminée avec succès ===
 [2026-12-15 14:20:40] === Début de la sauvegarde ===
 [2026-12-15 14:20:40] ERREUR : le dossier '/home/claude/tp-bash/dossier_inexistant' n'existe pas.
+[2026-12-15 14:22:01] === Début de la sauvegarde ===
+[2026-12-15 14:22:01] Archive créée : /home/claude/tp-bash/backups/backup_data_2026-12-15_14-22-01.tar.gz (4.0K)
+[2026-12-15 14:22:01] 0 ancienne(s) sauvegarde(s) supprimée(s) (rétention : 7 jours).
+[2026-12-15 14:22:01] === Sauvegarde terminée avec succès ===
