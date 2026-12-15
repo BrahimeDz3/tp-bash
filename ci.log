@@ -1,0 +1,73 @@
+[2026-12-15 14:21:27] [INFO] === DÉBUT DU PIPELINE CI ===
+[2026-12-15 14:21:27] [INFO] Étape 1/3 : récupération du code (file:///home/claude/tp-bash, branche main)
+[2026-12-15 14:21:27] [INFO] Premier lancement -> git clone
+Cloning into '/home/claude/tp-bash/ci_workspace'...
+[2026-12-15 14:21:27] [INFO] Commit testé : b0724f0 - Exercice 2.3 : backup.sh (archive horodatée, rotation 7 jours, set -Eeuo pipefail) + backup.log réel
+[2026-12-15 14:21:27] [INFO] Étape 2/3 : vérification syntaxique des scripts (bash -n)
+[2026-12-15 14:21:27] [OK] Syntaxe valide : backup.sh
+[2026-12-15 14:21:27] [OK] Syntaxe valide : check_disk.sh
+[2026-12-15 14:21:27] [OK] Syntaxe valide : demo_sans_pipefail.sh
+[2026-12-15 14:21:27] [OK] Syntaxe valide : exercice1.sh
+[2026-12-15 14:21:27] [INFO] Étape 3/3 : exécution des tests
+[2026-12-15 14:21:27] [OK] Fichier présent : check_disk.sh
+[2026-12-15 14:21:27] [OK] Fichier présent : backup.sh
+[2026-12-15 14:21:27] [ERREUR] test : fichier requis absent (REPONSES.md)
+[2026-12-15 14:21:27] [ERREUR] === PIPELINE ÉCHOUÉ ===
+[2026-12-15 14:23:19] [INFO] === DÉBUT DU PIPELINE CI ===
+[2026-12-15 14:23:19] [INFO] Étape 1/3 : récupération du code (file:///home/claude/tp-bash, branche main)
+[2026-12-15 14:23:19] [INFO] Dépôt déjà présent -> git pull
+From file:///home/claude/tp-bash
+ * branch            main       -> FETCH_HEAD
+   b0724f0..47dfba2  main       -> origin/main
+Updating b0724f0..47dfba2
+Fast-forward
+ REPONSES.md       | 122 ++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ backup.log        |   4 ++
+ crontab.txt       |   2 +
+ exercice4_cron.md |  34 +++++++++++++++
+ 4 files changed, 162 insertions(+)
+ create mode 100644 REPONSES.md
+ create mode 100644 crontab.txt
+ create mode 100644 exercice4_cron.md
+[2026-12-15 14:23:19] [INFO] Commit testé : 47dfba2 - Réponses aux questions de réflexion (REPONSES.md)
+[2026-12-15 14:23:19] [INFO] Étape 2/3 : vérification syntaxique des scripts (bash -n)
+[2026-12-15 14:23:19] [OK] Syntaxe valide : backup.sh
+[2026-12-15 14:23:19] [OK] Syntaxe valide : check_disk.sh
+[2026-12-15 14:23:19] [OK] Syntaxe valide : demo_sans_pipefail.sh
+[2026-12-15 14:23:19] [OK] Syntaxe valide : exercice1.sh
+[2026-12-15 14:23:19] [INFO] Étape 3/3 : exécution des tests
+[2026-12-15 14:23:19] [OK] Fichier présent : check_disk.sh
+[2026-12-15 14:23:19] [OK] Fichier présent : backup.sh
+[2026-12-15 14:23:19] [OK] Fichier présent : REPONSES.md
+Espace disque utilisé sur / : 17% (seuil : 100%)
+OK : utilisation du disque sous le seuil.
+[2026-12-15 14:23:19] [OK] Test fonctionnel check_disk.sh 100 -> code 0
+Erreur : le seuil doit être un entier entre 0 et 100 (reçu : 'abc').
+[2026-12-15 14:23:19] [OK] Test argument invalide check_disk.sh abc -> code non nul
+[2026-12-15 14:23:19] [INFO] === PIPELINE RÉUSSI en 0 s ===
+[2026-12-15 14:23:20] [INFO] === DÉBUT DU PIPELINE CI ===
+[2026-12-15 14:23:20] [INFO] Étape 1/3 : récupération du code (file:///home/claude/tp-bash, branche main)
+[2026-12-15 14:23:20] [INFO] Dépôt déjà présent -> git pull
+From file:///home/claude/tp-bash
+ * branch            main       -> FETCH_HEAD
+   47dfba2..42f34dc  main       -> origin/main
+Updating 47dfba2..42f34dc
+Fast-forward
+ README.md | 1 +
+ 1 file changed, 1 insertion(+)
+[2026-12-15 14:23:20] [INFO] Commit testé : 42f34dc - Test de la mise à jour (git pull) par ci.sh
+[2026-12-15 14:23:20] [INFO] Étape 2/3 : vérification syntaxique des scripts (bash -n)
+[2026-12-15 14:23:20] [OK] Syntaxe valide : backup.sh
+[2026-12-15 14:23:20] [OK] Syntaxe valide : check_disk.sh
+[2026-12-15 14:23:20] [OK] Syntaxe valide : demo_sans_pipefail.sh
+[2026-12-15 14:23:20] [OK] Syntaxe valide : exercice1.sh
+[2026-12-15 14:23:20] [INFO] Étape 3/3 : exécution des tests
+[2026-12-15 14:23:20] [OK] Fichier présent : check_disk.sh
+[2026-12-15 14:23:20] [OK] Fichier présent : backup.sh
+[2026-12-15 14:23:20] [OK] Fichier présent : REPONSES.md
+Espace disque utilisé sur / : 17% (seuil : 100%)
+OK : utilisation du disque sous le seuil.
+[2026-12-15 14:23:20] [OK] Test fonctionnel check_disk.sh 100 -> code 0
+Erreur : le seuil doit être un entier entre 0 et 100 (reçu : 'abc').
+[2026-12-15 14:23:20] [OK] Test argument invalide check_disk.sh abc -> code non nul
+[2026-12-15 14:23:20] [INFO] === PIPELINE RÉUSSI en 0 s ===
