@@ -16,6 +16,9 @@ Université Abderrahmane Mira — Béjaïa · Département Informatique
 | `ci.sh` | 2.5 | Mini-pipeline CI : clone/pull, tests, journal horodaté, code de sortie |
 | `ci.log` | 2.5 | Journal d'une exécution de `ci.sh` |
 | `REPONSES.md` | — | Réponses aux questions de réflexion + commandes utilisées |
+| `exercice4_cron.md` | 2.4 | Explication de la tâche cron + preuve d'exécution |
+| `demo_sans_pipefail.sh` | 2.3 | Démo : `tar` en échec avec/sans `set -Eeuo pipefail` |
+| `PUBLIER_SUR_GITHUB.md` | — | Étapes pour pousser le dépôt sur GitHub |
 
 ## Utilisation rapide
 
