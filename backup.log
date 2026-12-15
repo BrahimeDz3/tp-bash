@@ -1,0 +1,12 @@
+[2026-12-15 14:20:39] === Début de la sauvegarde ===
+[2026-12-15 14:20:39] Archive créée : /home/claude/tp-bash/backups/backup_data_2026-12-15_14-20-39.tar.gz (4.0K)
+[2026-12-15 14:20:39] Ancienne sauvegarde supprimée : /home/claude/tp-bash/backups/backup_data_2026-12-05_02-00-00.tar.gz
+[2026-12-15 14:20:39] Ancienne sauvegarde supprimée : /home/claude/tp-bash/backups/backup_data_2026-12-06_02-00-00.tar.gz
+[2026-12-15 14:20:39] 2 ancienne(s) sauvegarde(s) supprimée(s) (rétention : 7 jours).
+[2026-12-15 14:20:39] === Sauvegarde terminée avec succès ===
+[2026-12-15 14:20:40] === Début de la sauvegarde ===
+[2026-12-15 14:20:40] Archive créée : /home/claude/tp-bash/backups/backup_logs_2026-12-15_14-20-40.tar.gz (4.0K)
+[2026-12-15 14:20:40] 0 ancienne(s) sauvegarde(s) supprimée(s) (rétention : 7 jours).
+[2026-12-15 14:20:40] === Sauvegarde terminée avec succès ===
+[2026-12-15 14:20:40] === Début de la sauvegarde ===
+[2026-12-15 14:20:40] ERREUR : le dossier '/home/claude/tp-bash/dossier_inexistant' n'existe pas.

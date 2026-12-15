@@ -1,0 +1,7 @@
+--- SANS set -Eeuo pipefail ---
+tar a échoué (code 2) mais le script continue...
+Sauvegarde terminée avec succès
+Code de sortie du script : 0
+
+--- AVEC set -Eeuo pipefail ---
+Code de sortie du script : 2
