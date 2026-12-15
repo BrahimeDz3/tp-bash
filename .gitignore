@@ -1,0 +1,10 @@
+# Archives de sauvegarde (trop volumineuses / générées)
+backups/
+*.tar.gz
+# Dépôt cloné par ci.sh
+ci_workspace/
+# Fichiers temporaires
+*.tmp
+*.swp
+*~
+.DS_Store
