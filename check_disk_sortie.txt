@@ -1,0 +1,13 @@
+$ ./check_disk.sh
+Espace disque utilisé sur / : 17% (seuil : 80%)
+OK : utilisation du disque sous le seuil.
+Code de retour : 0
+
+$ ./check_disk.sh 10
+Espace disque utilisé sur / : 17% (seuil : 10%)
+ALERTE : l'utilisation du disque (17%) dépasse le seuil de 10% !
+Code de retour : 1
+
+$ ./check_disk.sh abc
+Erreur : le seuil doit être un entier entre 0 et 100 (reçu : 'abc').
+Code de retour : 2
