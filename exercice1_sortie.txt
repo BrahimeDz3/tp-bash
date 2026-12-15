@@ -1,0 +1,40 @@
+=== 1. Création de l'arborescence logs/ et data/ ===
+data:
+total 8.0K
+-rw-r--r-- 1 root root  0 Dec  5 14:20 ancien.txt
+-rw-r--r-- 1 root root 25 Dec 15 14:20 config.txt
+-rw-r--r-- 1 root root 21 Dec 15 14:20 etudiants.csv
+
+logs:
+total 12K
+-rw-r--r-- 1 root root  0 Dec  5 14:20 ancien.log
+-rw-r--r-- 1 root root 35 Dec 15 14:20 app1.log
+-rw-r--r-- 1 root root 29 Dec 15 14:20 app2.log
+-rw-r--r-- 1 root root 23 Dec 15 14:20 system.log
+
+=== 2. Liste des fichiers .log du dossier logs/ ===
+-rw-r--r-- 1 root root  0 Dec  5 14:20 logs/ancien.log
+-rw-r--r-- 1 root root 35 Dec 15 14:20 logs/app1.log
+-rw-r--r-- 1 root root 29 Dec 15 14:20 logs/app2.log
+-rw-r--r-- 1 root root 23 Dec 15 14:20 logs/system.log
+
+=== 3. Fichiers modifiés il y a plus de 7 jours ===
+./logs/ancien.log
+./data/ancien.txt
+
+=== 4a. Recherche du mot « erreur » dans les .log (avant ajout) ===
+Aucune occurrence trouvée.
+
+=== 4b. Ajout du mot « erreur » dans logs/app1.log ===
+
+=== 4c. Nouvelle recherche (après ajout) ===
+./logs/app1.log:[ERROR] erreur de connexion à la base de données
+
+=== 5. Script exécutable uniquement par son propriétaire ===
+-rwx------ 1 root root 78 Dec 15 14:20 data/mon_script.sh
+Bonjour, je ne suis exécutable que par mon propriétaire.
+
+=== Démo question de réflexion : chmod 644 ===
+-rw-r--r-- 1 root root 78 Dec 15 14:20 /tmp/test644.sh
+./exercice1.sh: line 45: /tmp/test644.sh: Permission denied
+-> Permission refusée : 644 = rw-r--r--, pas de bit x.
